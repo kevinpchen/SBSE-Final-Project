@@ -1,0 +1,26 @@
+{
+  "Bootstrap": {
+    "album": ["section p.lead", 2, "section h1", "section p.lead", 38, [576, 767], "section .col-md-8", 478],
+    "blog": [".blog-post p:not(.blog-post-meta)", 2, ".blog-post h2", ".blog-post-meta", 36, [768, 991], ".blog-post", 610],
+    "checkout": [".py-5 p.lead", 2, ".py-5 h1", ".py-5 p.lead", 42, [992, 1199], "body", 1010],
+    "cover": ["main p.lead", 2, "main h1", "main p.lead", 38, [1200, 1399], "main", 394],
+    "pricing": [".pricing-header p", 2, ".pricing-header h1", ".pricing-header p", 37, [576, 767], ".pricing-header", 688],
+    "product": ["h1.display-3", 1, "h1.display-3", "h3.fw-normal", 32, [1400, 1514], "main", 620]
+  },
+  "Bulma": {
+    "admin": ["h2.subtitle", 1, "h1.title", "h2.subtitle", 24, [769, 1023], "section.hero", 512],
+    "cover": ["h2.subtitle", 1, "h1.title", "h2.subtitle", 25, [1024, 1215], "h2.subtitle", 456],
+    "forum": [".box.content h4", 1, ".box.content h4", ".box.content article .media", 43, [1216, 1407], ".box.content", 636],
+    "landing": ["h2.subtitle", 2, "h1.title", "h2.subtitle", 25, [1408, 1514], "h2.subtitle", 570],
+    "contact": ["p.is-size-4", 2, "h1.title", "p.is-size-4", 53, [320, 768], "section.hero", 830],
+    "register": [".column.left p", 2, ".column.left h1", ".column.left h2", 30, [769, 1023], ".column.left p", 715]
+  },
+  "Pico": {
+    "v1-company": ["header hgroup p", 1, "header h1", "header hgroup p", 24, [576, 767], "header hgroup", 440],
+    "v1-sign-in": ["main hgroup p", 0.83, "main h1", "main hgroup p", 23, [768, 991], "main", 620],
+    "v1-basic-template": ["#preview > p", 2, "#preview h2", "#preview > p", 55, [992, 1199], "#preview > p", 600],
+    "v1-preview": ["#typography > p", 3, "#typography h2", "#typography > p", 57, [1200, 1514], "#typography > p", 675],
+    "v2-conditional-styling": ["header hgroup p", 0.75, ".pico h2", ".pico form", 48, [320, 575], ".pico form", 384],
+    "v2-html-classless": ["#preview > p", 2, "#preview h2", "#preview > p", 36, [576, 767], "#preview > p", 468]
+  }
+}

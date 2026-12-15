@@ -1,0 +1,8 @@
+{
+  "name": "responsive-width-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"measure": "node measure.mjs", "evidence": "node measure.mjs --evidence"},
+  "dependencies": {"playwright": "1.61.1"}
+}
